@@ -1,0 +1,6 @@
+{
+  "_comment": "站务文件转写记录。由同步脚本自动维护，不要手改。",
+  "1": { "source": "常用复制.txt", "md": "std-01-snippets.md", "srcHash": "99D46D28B7853A05E8BE6C31FC96AAA0", "syncedAt": "2026-11-03T11:27:13" },
+  "2": { "source": "站务图片.txt", "md": "std-02-images.md", "srcHash": "0EEFB517C4968D3B5F24BDB2321D8550", "syncedAt": "2026-11-03T11:27:13" },
+  "4": { "source": "颜色方案.txt", "md": "std-04-color-scheme.md", "srcHash": "324234492022220370640FB5C0C66798", "syncedAt": "2026-11-03T11:27:13" }
+}
