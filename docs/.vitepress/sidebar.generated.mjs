@@ -3,7 +3,7 @@
 // ==========================================================
 // 这个文件由 Docs Console 自动生成，手改会被覆盖。
 // 想让某篇文档在侧栏里显示别的名字：改 data/sidebar.json 的 labels。
-// 生成时间：2026-12-08 15:59
+// 生成时间：2026-12-08 17:35
 // ==========================================================
 
 export default [
@@ -13,6 +13,10 @@ export default [
       {
         "text": "Once upon a Time in Cyberpark",
         "link": "/Cyberpark Tales/once-upon-a-time-in-cyberpark"
+      },
+      {
+        "text": "test2",
+        "link": "/Cyberpark Tales/test2"
       }
     ]
   },
