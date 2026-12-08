@@ -74,5 +74,6 @@
 如果出现冲突，**按上表的顺序**显示最重要的。
 :::
 
-***
-本文由小盐排版
+<div style="margin-top:48px;padding-top:20px;border-top:1px solid var(--vp-c-divider);text-align:center;font-size:13px;color:var(--vp-c-text-3)">
+本页由 <strong>Clare Logan Halifax</strong> 从站务原始文件转写整理
+</div>

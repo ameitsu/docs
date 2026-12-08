@@ -40,10 +40,10 @@ echo.
 echo   --------------------------------------------
 echo.
 
-REM Delay 4s then open the browser, in the background, silently.
+REM Delay 1s then open the browser, in the background, silently.
 REM   start /b   -> run without a new console window
 REM   -WindowStyle Hidden -> the powershell itself shows nothing
-start /b "" powershell -NoProfile -WindowStyle Hidden -Command "Start-Sleep -Seconds 4; Start-Process 'http://localhost:4173'"
+start /b "" powershell -NoProfile -WindowStyle Hidden -Command "Start-Sleep -Seconds 1; Start-Process 'http://localhost:4173'"
 
 call npm run docs:preview
 

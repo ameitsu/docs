@@ -1,10 +1,20 @@
 import { defineConfig } from 'vitepress'
 
+// 侧栏由 Docs Console 生成，别手改这个文件；要改显示名去 DC 里改
+import sidebar from './sidebar.generated.mjs'
+
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
   base: '/docs/',
   title: "Cyberpark Docs by Ameitsu",
   description: "The repository of trivial stories and others.",
+
+  head: [
+    ['link', { rel: 'icon', type: 'image/png', sizes: '32x32', href: '/docs/favicon-32.png' }],
+    ['link', { rel: 'icon', type: 'image/png', sizes: '192x192', href: '/docs/favicon-192.png' }],
+    ['link', { rel: 'apple-touch-icon', sizes: '180x180', href: '/docs/apple-touch-icon.png' }],
+  ],
+
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
     nav: [
@@ -15,32 +25,10 @@ export default defineConfig({
       {text:"Xtra",link:"/extras/xtra-main"},
     ],
 
-    sidebar: [
-      {
-        text: 'Cyberpark Tales',
-        items: [
-          { text: 'Once upon a Time in Cyberpark', link: '/Cyberpark Tales/once-upon-a-time-in-cyberpark' },
-        ],
-      },
-      {
-        text:"站务文件",
-        items:[
-          {text:"站务文件概述",link:"/stdfiles/std-main"},
-          {text:"站务1号 常用复制",link:"/stdfiles/std-01-snippets"},
-          {text:"站务2号 站务图片",link:"/stdfiles/std-02-images"},
-          {text:"站务4号 颜色方案",link:"/stdfiles/std-04-color-scheme"},
-        ]
-      },
-      {
-        text:"Xtra",
-        items:[
-          {text:"Xtra 概述",link:"/extras/xtra-main"},
-        ]
-      },
-    ],
+    sidebar,
 
     socialLinks: [
-      { icon: 'https://cdn.jsdelivr.net/gh/ameitsu/SproutLink@main/imgCPBK.jpg', link: 'https://ameitsu.github.io' }
+      { icon: 'public/favicon-32.png', link: 'https://ameitsu.github.io' }
     ],
 
     search: {
